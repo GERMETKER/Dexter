@@ -1,0 +1,93 @@
+﻿<Window x:Class="Dexter.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Dexter"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+
+        <ScrollViewer Grid.Column="0" HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Auto" HorizontalContentAlignment="Center" Margin="0,25,0,-25">
+            <StackPanel>
+                <TextBlock Grid.Column="0" HorizontalAlignment="Center">
+                    <Run FontSize="20" FontFamily="Impact" Text="Наши лучшие работы" Foreground="DarkGray"/>
+                </TextBlock>
+                <Image Source="Images/Walter.jpg" Height="150"></Image>
+                <TextBlock Grid.Column="0" HorizontalAlignment="Center">
+                    <Run FontSize="16" FontFamily="Impact" Text="Волтер Уайт"/>
+                </TextBlock>
+                <Image Source="Images/Раян Гослинг.jpg" Height="150"></Image>
+                <TextBlock Grid.Column="0" HorizontalAlignment="Center">
+                    <Run FontSize="16" FontFamily="Impact" Text="Раян Гослинг"/>
+                </TextBlock>
+                <Image Source="Images/Dexter.jpg" Height="150"></Image>
+                <TextBlock Grid.Column="0" HorizontalAlignment="Center">
+                    <Run FontSize="16" FontFamily="Impact" Text="Декстер Морган"/>
+                </TextBlock>
+                <Image Source="Images/Соль Гудман.jpg" Height="150"></Image>
+                <TextBlock Grid.Column="0" HorizontalAlignment="Center">
+                    <Run FontSize="16" FontFamily="Impact" Text="Сол Гудман"/>
+                </TextBlock>
+
+            </StackPanel>
+
+        </ScrollViewer>
+
+        <TabControl Grid.Column="1">
+            <TabItem Header="Инструменты">
+                <StackPanel>
+                    <Menu Height="20" VerticalAlignment="Top">
+                    <MenuItem Header="Файл">
+                        <MenuItem Header="Новый"></MenuItem>
+                        <MenuItem Header="Открыть"></MenuItem>
+                    </MenuItem>
+                    <MenuItem Header="Редактировать">
+                        <MenuItem Header="Обрезать">
+                            <MenuItem Header="Обрезать квадрат"></MenuItem>
+                            <MenuItem Header="Произвольная обрезка"></MenuItem>
+                        </MenuItem>
+                        <MenuItem Header="Изменить цвет"></MenuItem>
+                    </MenuItem>
+                </Menu>
+                <TextBlock>
+                    <Run FontSize="20" FontFamily="Impact" Text="Услуги" />
+                </TextBlock>
+                    <StackPanel>
+                        <TextBlock FontSize="14">Фотография</TextBlock>
+                        <TextBlock FontSize="14">Ретуширование</TextBlock>
+                        <TextBlock FontSize="14">Исправление недостатков</TextBlock>
+                        <TextBlock FontSize="14">Изменение фона</TextBlock>
+                        <StackPanel.ContextMenu>
+                            <ContextMenu>
+                                <MenuItem Header="Редактировать"></MenuItem>
+                                <MenuItem Header="Удалить"></MenuItem>
+                                <MenuItem Header="Создать на основе"></MenuItem>
+                            </ContextMenu>
+                        </StackPanel.ContextMenu>
+                    </StackPanel>
+                    
+                    
+                
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Расписание">
+
+            </TabItem>
+
+
+        </TabControl>
+
+        <Calendar Grid.Column="2" SelectionMode="SingleDate">
+            <Calendar.BlackoutDates>
+                <CalendarDateRange Start="08.24.2025" End="09.25.2025" ></CalendarDateRange>
+            </Calendar.BlackoutDates>
+        </Calendar>
+    </Grid>
+</Window>
